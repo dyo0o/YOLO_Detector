@@ -5,7 +5,7 @@ from ultralytics import YOLO
 
 MODEL_PATH = "yolo26n.pt"
 
-SOURCE = 0
+SOURCE = "video/ex1.mp4"
 
 LIMIT_VIDEO_FPS = True
 TARGET_VIDEO_FPS = 15
